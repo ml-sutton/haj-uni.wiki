@@ -31,6 +31,7 @@
 - [service/notificationService](service/notificationService/Home.md)
 - [service/pharmacyDirections](service/pharmacyDirections/Home.md)
 - [service/pharmacyLocator](service/pharmacyLocator/Home.md)
+- [service/prescriptionOcrService](service/prescriptionOcrService/Home.md)
 - [service/privacyService](service/privacyService/Home.md)
 - [service/rewardedAdService](service/rewardedAdService/Home.md)
 - [stores/databaseStore](stores/databaseStore/Home.md)
@@ -42,3 +43,4 @@
 - [utils/id](utils/id/Home.md)
 - [utils/medicationSupply](utils/medicationSupply/Home.md)
 - [utils/openMapsDirections](utils/openMapsDirections/Home.md)
+- [utils/prescriptionLabelParser](utils/prescriptionLabelParser/Home.md)

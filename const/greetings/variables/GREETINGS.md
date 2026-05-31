@@ -2,7 +2,7 @@
 
 > `const` **GREETINGS**: readonly \[`"Good morning"`, `"Good afternoon"`, `"Good evening"`, `"Hello"`\]
 
-Defined in: [const/greetings.ts:7](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/const/greetings.ts#L7)
+Defined in: [const/greetings.ts:7](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/const/greetings.ts#L7)
 
 Greeting strings indexed by time-of-day bucket: morning, afternoon, evening, and a generic fallback.
 

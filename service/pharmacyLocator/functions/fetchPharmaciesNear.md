@@ -2,7 +2,7 @@
 
 > **fetchPharmaciesNear**(`latitude`, `longitude`, `radiusMeters?`): `Promise`\<[`PharmacyPlace`](../type-aliases/PharmacyPlace.md)[]\>
 
-Defined in: [service/pharmacyLocator.ts:188](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyLocator.ts#L188)
+Defined in: [service/pharmacyLocator.ts:188](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyLocator.ts#L188)
 
 Fetches pharmacies within a radius of a geographic point.
 

@@ -2,7 +2,7 @@
 
 > **useQuickExitGyroscope**(): `void`
 
-Defined in: [hooks/useQuickExitGyroscope.ts:54](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/hooks/useQuickExitGyroscope.ts#L54)
+Defined in: [hooks/useQuickExitGyroscope.ts:54](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/hooks/useQuickExitGyroscope.ts#L54)
 
 Listens for a sharp phone jerk while authenticated and quick exit is enabled.
 

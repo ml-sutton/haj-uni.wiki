@@ -2,7 +2,7 @@
 
 > **PharmacyPlace** = `object`
 
-Defined in: [service/pharmacyLocator.ts:4](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyLocator.ts#L4)
+Defined in: [service/pharmacyLocator.ts:4](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyLocator.ts#L4)
 
 A pharmacy or chemist near the user's location for map display.
 
@@ -12,7 +12,7 @@ A pharmacy or chemist near the user's location for map display.
 
 > **id**: `string`
 
-Defined in: [service/pharmacyLocator.ts:6](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyLocator.ts#L6)
+Defined in: [service/pharmacyLocator.ts:6](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyLocator.ts#L6)
 
 Stable id (`place_id` from Google or `type/id` from OpenStreetMap).
 
@@ -22,7 +22,7 @@ Stable id (`place_id` from Google or `type/id` from OpenStreetMap).
 
 > **latitude**: `number`
 
-Defined in: [service/pharmacyLocator.ts:9](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyLocator.ts#L9)
+Defined in: [service/pharmacyLocator.ts:9](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyLocator.ts#L9)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [service/pharmacyLocator.ts:9](https://github.com/ml-sutton/haj-uni/
 
 > **longitude**: `number`
 
-Defined in: [service/pharmacyLocator.ts:10](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyLocator.ts#L10)
+Defined in: [service/pharmacyLocator.ts:10](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyLocator.ts#L10)
 
 ***
 
@@ -38,6 +38,6 @@ Defined in: [service/pharmacyLocator.ts:10](https://github.com/ml-sutton/haj-uni
 
 > **name**: `string`
 
-Defined in: [service/pharmacyLocator.ts:8](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyLocator.ts#L8)
+Defined in: [service/pharmacyLocator.ts:8](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyLocator.ts#L8)
 
 Display name; may be generic `"Pharmacy"` when OSM has no name tag.

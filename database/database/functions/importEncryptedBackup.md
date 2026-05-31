@@ -2,7 +2,7 @@
 
 > **importEncryptedBackup**(`json`): `Promise`\<`void`\>
 
-Defined in: [database/database.ts:389](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/database/database.ts#L389)
+Defined in: [database/database.ts:389](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/database/database.ts#L389)
 
 Restores local database keys from an export JSON string (e.g. Firestore download).
 

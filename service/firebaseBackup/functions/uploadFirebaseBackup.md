@@ -2,7 +2,7 @@
 
 > **uploadFirebaseBackup**(): `Promise`\<`void`\>
 
-Defined in: [service/firebaseBackup.ts:53](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/firebaseBackup.ts#L53)
+Defined in: [service/firebaseBackup.ts:53](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/firebaseBackup.ts#L53)
 
 Uploads the local encrypted database blob to Firestore for the signed-in user.
 

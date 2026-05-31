@@ -2,7 +2,7 @@
 
 > **UsePharmacyMapLocationResult** = `object`
 
-Defined in: [hooks/usePharmacyMapLocation.ts:19](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/hooks/usePharmacyMapLocation.ts#L19)
+Defined in: [hooks/usePharmacyMapLocation.ts:19](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/hooks/usePharmacyMapLocation.ts#L19)
 
 Return value of [usePharmacyMapLocation](../functions/usePharmacyMapLocation.md).
 
@@ -12,7 +12,7 @@ Return value of [usePharmacyMapLocation](../functions/usePharmacyMapLocation.md)
 
 > **batteryBlocked**: `boolean`
 
-Defined in: [hooks/usePharmacyMapLocation.ts:23](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/hooks/usePharmacyMapLocation.ts#L23)
+Defined in: [hooks/usePharmacyMapLocation.ts:23](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/hooks/usePharmacyMapLocation.ts#L23)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [hooks/usePharmacyMapLocation.ts:23](https://github.com/ml-sutton/ha
 
 > **coords**: [`MapCoordinates`](MapCoordinates.md) \| `null`
 
-Defined in: [hooks/usePharmacyMapLocation.ts:20](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/hooks/usePharmacyMapLocation.ts#L20)
+Defined in: [hooks/usePharmacyMapLocation.ts:20](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/hooks/usePharmacyMapLocation.ts#L20)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [hooks/usePharmacyMapLocation.ts:20](https://github.com/ml-sutton/ha
 
 > **error**: `string` \| `null`
 
-Defined in: [hooks/usePharmacyMapLocation.ts:21](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/hooks/usePharmacyMapLocation.ts#L21)
+Defined in: [hooks/usePharmacyMapLocation.ts:21](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/hooks/usePharmacyMapLocation.ts#L21)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [hooks/usePharmacyMapLocation.ts:21](https://github.com/ml-sutton/ha
 
 > **loading**: `boolean`
 
-Defined in: [hooks/usePharmacyMapLocation.ts:22](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/hooks/usePharmacyMapLocation.ts#L22)
+Defined in: [hooks/usePharmacyMapLocation.ts:22](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/hooks/usePharmacyMapLocation.ts#L22)

@@ -2,7 +2,7 @@
 
 > **usePharmacyMapLocation**(): [`UsePharmacyMapLocationResult`](../type-aliases/UsePharmacyMapLocationResult.md)
 
-Defined in: [hooks/usePharmacyMapLocation.ts:36](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/hooks/usePharmacyMapLocation.ts#L36)
+Defined in: [hooks/usePharmacyMapLocation.ts:36](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/hooks/usePharmacyMapLocation.ts#L36)
 
 Provides foreground location updates for the pharmacy map while mounted.
 

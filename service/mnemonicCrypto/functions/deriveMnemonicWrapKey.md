@@ -2,7 +2,7 @@
 
 > **deriveMnemonicWrapKey**(`normalizedMnemonic`): `Promise`\<`string`\>
 
-Defined in: [service/mnemonicCrypto.ts:66](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/mnemonicCrypto.ts#L66)
+Defined in: [service/mnemonicCrypto.ts:66](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/mnemonicCrypto.ts#L66)
 
 Derives a 256-bit hex wrap key from a valid BIP39 mnemonic.
 

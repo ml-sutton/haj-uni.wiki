@@ -2,7 +2,7 @@
 
 > **RewardedAdUnitIdOptions** = `object`
 
-Defined in: [service/rewardedAdService.ts:10](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/rewardedAdService.ts#L10)
+Defined in: [service/rewardedAdService.ts:10](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/rewardedAdService.ts#L10)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [service/rewardedAdService.ts:10](https://github.com/ml-sutton/haj-u
 
 > `optional` **fallbackUnitId?**: `string`
 
-Defined in: [service/rewardedAdService.ts:12](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/rewardedAdService.ts#L12)
+Defined in: [service/rewardedAdService.ts:12](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/rewardedAdService.ts#L12)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [service/rewardedAdService.ts:12](https://github.com/ml-sutton/haj-u
 
 > `optional` **unitId?**: `string`
 
-Defined in: [service/rewardedAdService.ts:11](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/rewardedAdService.ts#L11)
+Defined in: [service/rewardedAdService.ts:11](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/rewardedAdService.ts#L11)

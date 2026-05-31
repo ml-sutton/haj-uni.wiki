@@ -2,7 +2,7 @@
 
 > **getIngestionGuidance**(`method`): `object`
 
-Defined in: [const/ingestionGuidance.ts:12](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/const/ingestionGuidance.ts#L12)
+Defined in: [const/ingestionGuidance.ts:12](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/const/ingestionGuidance.ts#L12)
 
 Returns general ingestion reminders for a given administration method.
 

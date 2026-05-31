@@ -2,7 +2,7 @@
 
 > **SafePreferencesStore** = `object`
 
-Defined in: [stores/safePreferencesStore.ts:12](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L12)
+Defined in: [stores/safePreferencesStore.ts:12](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L12)
 
 Zustand state for non-encrypted app preferences.
 
@@ -12,7 +12,7 @@ Zustand state for non-encrypted app preferences.
 
 > **biometricEnabled**: [`SafePreferences`](../../../models/preferences/type-aliases/SafePreferences.md)\[`"biometricEnabled"`\]
 
-Defined in: [stores/safePreferencesStore.ts:20](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L20)
+Defined in: [stores/safePreferencesStore.ts:20](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L20)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [stores/safePreferencesStore.ts:20](https://github.com/ml-sutton/haj
 
 > **discreteMode**: [`SafePreferences`](../../../models/preferences/type-aliases/SafePreferences.md)\[`"discreteMode"`\]
 
-Defined in: [stores/safePreferencesStore.ts:15](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L15)
+Defined in: [stores/safePreferencesStore.ts:15](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L15)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [stores/safePreferencesStore.ts:15](https://github.com/ml-sutton/haj
 
 > **hydrateFromDb**: () => `Promise`\<`void`\>
 
-Defined in: [stores/safePreferencesStore.ts:26](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L26)
+Defined in: [stores/safePreferencesStore.ts:26](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L26)
 
 Loads from DB into store. Call once when (tabs) mount. Keeps defaults on error.
 
@@ -42,7 +42,7 @@ Loads from DB into store. Call once when (tabs) mount. Keeps defaults on error.
 
 > **notificationsEnabled**: [`SafePreferences`](../../../models/preferences/type-aliases/SafePreferences.md)\[`"notificationsEnabled"`\]
 
-Defined in: [stores/safePreferencesStore.ts:19](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L19)
+Defined in: [stores/safePreferencesStore.ts:19](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L19)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [stores/safePreferencesStore.ts:19](https://github.com/ml-sutton/haj
 
 > **quickExitEnabled**: [`SafePreferences`](../../../models/preferences/type-aliases/SafePreferences.md)\[`"quickExitEnabled"`\]
 
-Defined in: [stores/safePreferencesStore.ts:17](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L17)
+Defined in: [stores/safePreferencesStore.ts:17](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L17)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [stores/safePreferencesStore.ts:17](https://github.com/ml-sutton/haj
 
 > **resetToDefaults**: () => `void`
 
-Defined in: [stores/safePreferencesStore.ts:28](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L28)
+Defined in: [stores/safePreferencesStore.ts:28](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L28)
 
 Resets to defaults in memory only (e.g. after clearAllData). Does not write to DB.
 
@@ -72,7 +72,7 @@ Resets to defaults in memory only (e.g. after clearAllData). Does not write to D
 
 > **selfDestructEnabled**: [`SafePreferences`](../../../models/preferences/type-aliases/SafePreferences.md)\[`"selfDestructEnabled"`\]
 
-Defined in: [stores/safePreferencesStore.ts:16](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L16)
+Defined in: [stores/safePreferencesStore.ts:16](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L16)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [stores/safePreferencesStore.ts:16](https://github.com/ml-sutton/haj
 
 > **setSafePreferences**: (`prefs`) => `void`
 
-Defined in: [stores/safePreferencesStore.ts:22](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L22)
+Defined in: [stores/safePreferencesStore.ts:22](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L22)
 
 Replaces all fields and persists to DB.
 
@@ -100,7 +100,7 @@ Replaces all fields and persists to DB.
 
 > **silentMode**: [`SafePreferences`](../../../models/preferences/type-aliases/SafePreferences.md)\[`"silentMode"`\]
 
-Defined in: [stores/safePreferencesStore.ts:18](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L18)
+Defined in: [stores/safePreferencesStore.ts:18](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L18)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [stores/safePreferencesStore.ts:18](https://github.com/ml-sutton/haj
 
 > **theme**: [`SafePreferences`](../../../models/preferences/type-aliases/SafePreferences.md)\[`"theme"`\]
 
-Defined in: [stores/safePreferencesStore.ts:14](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L14)
+Defined in: [stores/safePreferencesStore.ts:14](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L14)
 
 All safe preference fields; source of truth while tabs are active.
 
@@ -118,7 +118,7 @@ All safe preference fields; source of truth while tabs are active.
 
 > **updateSafePreferences**: (`patch`) => `void`
 
-Defined in: [stores/safePreferencesStore.ts:24](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/safePreferencesStore.ts#L24)
+Defined in: [stores/safePreferencesStore.ts:24](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/stores/safePreferencesStore.ts#L24)
 
 Merges a partial update and persists to DB.
 

@@ -2,7 +2,7 @@
 
 > **refreshBiometricEncryptionKeyIfEnabled**(`hexKey`, `biometricEnabled`): `Promise`\<`void`\>
 
-Defined in: [service/biometricKeyStore.ts:112](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/biometricKeyStore.ts#L112)
+Defined in: [service/biometricKeyStore.ts:112](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/biometricKeyStore.ts#L112)
 
 Re-saves the session encryption key for biometrics after a successful PIN unlock.
 

@@ -2,7 +2,7 @@
 
 > **PharmacyRoute** = `object`
 
-Defined in: [service/pharmacyDirections.ts:12](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyDirections.ts#L12)
+Defined in: [service/pharmacyDirections.ts:12](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyDirections.ts#L12)
 
 Walking route geometry and summary statistics from origin to pharmacy.
 
@@ -12,7 +12,7 @@ Walking route geometry and summary statistics from origin to pharmacy.
 
 > **coordinates**: [`RouteCoordinate`](RouteCoordinate.md)[]
 
-Defined in: [service/pharmacyDirections.ts:14](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyDirections.ts#L14)
+Defined in: [service/pharmacyDirections.ts:14](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyDirections.ts#L14)
 
 Ordered path from start to destination (may be two points if routing failed).
 
@@ -22,7 +22,7 @@ Ordered path from start to destination (may be two points if routing failed).
 
 > **distanceMeters**: `number`
 
-Defined in: [service/pharmacyDirections.ts:15](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyDirections.ts#L15)
+Defined in: [service/pharmacyDirections.ts:15](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyDirections.ts#L15)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [service/pharmacyDirections.ts:15](https://github.com/ml-sutton/haj-
 
 > **durationSeconds**: `number`
 
-Defined in: [service/pharmacyDirections.ts:16](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/pharmacyDirections.ts#L16)
+Defined in: [service/pharmacyDirections.ts:16](https://github.com/ml-sutton/haj-uni/blob/4356a856c0dfafa8a54f66613b916f5012ba6e0e/service/pharmacyDirections.ts#L16)
