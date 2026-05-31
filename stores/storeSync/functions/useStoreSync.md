@@ -2,7 +2,7 @@
 
 > **useStoreSync**(): `void`
 
-Defined in: [stores/storeSync.ts:20](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/storeSync.ts#L20)
+Defined in: [stores/storeSync.ts:20](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/storeSync.ts#L20)
 
 Keeps the encrypted user store in sync with on-disk data while the tabs layout is mounted.
 

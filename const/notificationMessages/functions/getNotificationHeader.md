@@ -2,7 +2,7 @@
 
 > **getNotificationHeader**(`isDiscrete`): `string`
 
-Defined in: [const/notificationMessages.ts:41](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/const/notificationMessages.ts#L41)
+Defined in: [const/notificationMessages.ts:41](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/const/notificationMessages.ts#L41)
 
 Returns the notification title shown in the system tray.
 

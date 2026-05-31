@@ -1,6 +1,6 @@
 # Interface: ScheduleDoseRemindersOptions
 
-Defined in: [service/notificationService.ts:44](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/service/notificationService.ts#L44)
+Defined in: [service/notificationService.ts:44](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/notificationService.ts#L44)
 
 Options for [scheduleDoseReminders](../functions/scheduleDoseReminders.md) controlling copy and delivery behavior.
 
@@ -10,7 +10,7 @@ Options for [scheduleDoseReminders](../functions/scheduleDoseReminders.md) contr
 
 > `optional` **force?**: `boolean`
 
-Defined in: [service/notificationService.ts:50](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/service/notificationService.ts#L50)
+Defined in: [service/notificationService.ts:50](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/notificationService.ts#L50)
 
 Force scheduling even when `notificationsEnabled` in safe preferences is false.
 
@@ -20,7 +20,7 @@ Force scheduling even when `notificationsEnabled` in safe preferences is false.
 
 > `optional` **isDiscrete?**: `boolean`
 
-Defined in: [service/notificationService.ts:46](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/service/notificationService.ts#L46)
+Defined in: [service/notificationService.ts:46](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/notificationService.ts#L46)
 
 When true, uses discrete notification copy (e.g. generic "shark fact" style).
 
@@ -30,6 +30,6 @@ When true, uses discrete notification copy (e.g. generic "shark fact" style).
 
 > `optional` **isSilent?**: `boolean`
 
-Defined in: [service/notificationService.ts:48](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/service/notificationService.ts#L48)
+Defined in: [service/notificationService.ts:48](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/notificationService.ts#L48)
 
 When true, deliver reminders silently (no notification sound).

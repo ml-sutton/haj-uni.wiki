@@ -2,7 +2,7 @@
 
 > **validateMedication**(`data`): `object`
 
-Defined in: [models/medication.ts:41](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/models/medication.ts#L41)
+Defined in: [models/medication.ts:41](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/models/medication.ts#L41)
 
 Parses and validates unknown input as a [Medication](../type-aliases/Medication.md).
 

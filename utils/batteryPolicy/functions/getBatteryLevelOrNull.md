@@ -2,7 +2,7 @@
 
 > **getBatteryLevelOrNull**(): `Promise`\<`number` \| `null`\>
 
-Defined in: [utils/batteryPolicy.ts:41](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/utils/batteryPolicy.ts#L41)
+Defined in: [utils/batteryPolicy.ts:41](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/utils/batteryPolicy.ts#L41)
 
 Reads the current battery level when the platform exposes it.
 

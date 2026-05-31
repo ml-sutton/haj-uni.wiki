@@ -2,7 +2,7 @@
 
 > **runQuickExit**(): `Promise`\<`void`\>
 
-Defined in: [service/privacyService.ts:33](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/service/privacyService.ts#L33)
+Defined in: [service/privacyService.ts:33](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/service/privacyService.ts#L33)
 
 Persists in-memory state, then clears session and preference stores without destroying local DB files.
 

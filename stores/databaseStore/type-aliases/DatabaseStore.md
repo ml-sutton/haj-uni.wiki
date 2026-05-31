@@ -2,7 +2,7 @@
 
 > **DatabaseStore** = `object`
 
-Defined in: [stores/databaseStore.ts:12](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L12)
+Defined in: [stores/databaseStore.ts:12](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L12)
 
 Zustand state and actions for the encrypted user session.
 
@@ -12,7 +12,7 @@ Zustand state and actions for the encrypted user session.
 
 > **clearAuth**: () => `void`
 
-Defined in: [stores/databaseStore.ts:26](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L26)
+Defined in: [stores/databaseStore.ts:26](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L26)
 
 Clears auth flag, session key, and in-memory user (logout / quick exit).
 
@@ -26,7 +26,7 @@ Clears auth flag, session key, and in-memory user (logout / quick exit).
 
 > **encryptionKey**: `string` \| `null`
 
-Defined in: [stores/databaseStore.ts:18](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L18)
+Defined in: [stores/databaseStore.ts:18](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L18)
 
 Session encryption key (derived from PIN). Used for encrypt/decrypt of `user`.
 
@@ -36,7 +36,7 @@ Session encryption key (derived from PIN). Used for encrypt/decrypt of `user`.
 
 > **isAuthed**: `boolean`
 
-Defined in: [stores/databaseStore.ts:16](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L16)
+Defined in: [stores/databaseStore.ts:16](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L16)
 
 Whether the user has an active session (unlocked).
 
@@ -46,7 +46,7 @@ Whether the user has an active session (unlocked).
 
 > **setEncryptionKey**: (`encryptionKey`) => `void`
 
-Defined in: [stores/databaseStore.ts:24](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L24)
+Defined in: [stores/databaseStore.ts:24](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L24)
 
 Sets or clears the session encryption key.
 
@@ -66,7 +66,7 @@ Sets or clears the session encryption key.
 
 > **setIsAuthed**: (`isAuthed`) => `void`
 
-Defined in: [stores/databaseStore.ts:22](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L22)
+Defined in: [stores/databaseStore.ts:22](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L22)
 
 Sets authenticated flag without changing key or user.
 
@@ -86,7 +86,7 @@ Sets authenticated flag without changing key or user.
 
 > **setUser**: (`user`) => `void`
 
-Defined in: [stores/databaseStore.ts:20](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L20)
+Defined in: [stores/databaseStore.ts:20](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L20)
 
 Replaces in-memory user (e.g. after edits in tabs).
 
@@ -106,6 +106,6 @@ Replaces in-memory user (e.g. after edits in tabs).
 
 > **user**: [`User`](../../../models/user/type-aliases/User.md) \| `null`
 
-Defined in: [stores/databaseStore.ts:14](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L14)
+Defined in: [stores/databaseStore.ts:14](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L14)
 
 Encrypted user data. Source of truth for (tabs); synced to DB periodically and on blur.

@@ -2,7 +2,7 @@
 
 > **useFirebaseUser**(): `object`
 
-Defined in: [hooks/useFirebaseUser.ts:16](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/hooks/useFirebaseUser.ts#L16)
+Defined in: [hooks/useFirebaseUser.ts:16](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/hooks/useFirebaseUser.ts#L16)
 
 Subscribes to Firebase Authentication state for cloud backup sign-in UI.
 

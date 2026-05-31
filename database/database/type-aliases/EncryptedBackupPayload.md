@@ -2,7 +2,7 @@
 
 > **EncryptedBackupPayload** = `object`
 
-Defined in: [database/database.ts:324](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/database/database.ts#L324)
+Defined in: [database/database.ts:324](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/database/database.ts#L324)
 
 JSON shape exported for cloud backup or file export.
 
@@ -12,7 +12,7 @@ JSON shape exported for cloud backup or file export.
 
 > **encrypted**: `string`
 
-Defined in: [database/database.ts:325](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/database/database.ts#L325)
+Defined in: [database/database.ts:325](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/database/database.ts#L325)
 
 AES ciphertext blob (`iv:base64`) or legacy plaintext JSON.
 
@@ -22,7 +22,7 @@ AES ciphertext blob (`iv:base64`) or legacy plaintext JSON.
 
 > `optional` **safePreferences?**: [`SafePreferences`](../../../models/preferences/type-aliases/SafePreferences.md)
 
-Defined in: [database/database.ts:329](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/database/database.ts#L329)
+Defined in: [database/database.ts:329](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/database/database.ts#L329)
 
 Optional plaintext safe prefs included in the backup bundle.
 
@@ -32,7 +32,7 @@ Optional plaintext safe prefs included in the backup bundle.
 
 > **salt**: `string`
 
-Defined in: [database/database.ts:326](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/database/database.ts#L326)
+Defined in: [database/database.ts:326](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/database/database.ts#L326)
 
 Hex salt for PIN KDF.
 
@@ -42,7 +42,7 @@ Hex salt for PIN KDF.
 
 > `optional` **wrappedMasterByMnemonic?**: `string` \| `null`
 
-Defined in: [database/database.ts:328](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/database/database.ts#L328)
+Defined in: [database/database.ts:328](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/database/database.ts#L328)
 
 Optional mnemonic-wrapped master key.
 
@@ -52,6 +52,6 @@ Optional mnemonic-wrapped master key.
 
 > `optional` **wrappedMasterByPin?**: `string` \| `null`
 
-Defined in: [database/database.ts:327](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/database/database.ts#L327)
+Defined in: [database/database.ts:327](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/database/database.ts#L327)
 
 Optional PIN-wrapped master key.

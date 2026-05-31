@@ -2,7 +2,7 @@
 
 > **getDepletedMedications**(`medications`): `object`[]
 
-Defined in: [utils/medicationSupply.ts:19](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/utils/medicationSupply.ts#L19)
+Defined in: [utils/medicationSupply.ts:19](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/utils/medicationSupply.ts#L19)
 
 Filters medications whose supply is depleted.
 

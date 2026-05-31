@@ -2,7 +2,7 @@
 
 > **login**(`pin`): `Promise`\<`string`\>
 
-Defined in: [database/database.ts:206](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/database/database.ts#L206)
+Defined in: [database/database.ts:206](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/database/database.ts#L206)
 
 Verifies the PIN and returns the master (or legacy derived) encryption key for the session.
 

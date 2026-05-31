@@ -2,7 +2,7 @@
 
 > **secureGetItem**(`secureKey`): `Promise`\<`string` \| `null`\>
 
-Defined in: [lib/secureStorage.ts:227](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/lib/secureStorage.ts#L227)
+Defined in: [lib/secureStorage.ts:227](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/lib/secureStorage.ts#L227)
 
 Reads a value from secure storage, migrating legacy AsyncStorage on first access.
 

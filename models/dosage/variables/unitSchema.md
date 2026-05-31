@@ -2,7 +2,7 @@
 
 > `const` **unitSchema**: `ZodEnum`\<\[`"mg"`, `"mL"`, `"mcg"`, `"g"`, `"IU"`, `"patch"`, `"Other"`\]\>
 
-Defined in: [models/dosage.ts:10](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/models/dosage.ts#L10)
+Defined in: [models/dosage.ts:10](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/models/dosage.ts#L10)
 
 Unit of measure for a dosage amount (e.g. mg, patch, IU).
 

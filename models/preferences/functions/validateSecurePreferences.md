@@ -2,7 +2,7 @@
 
 > **validateSecurePreferences**(`data`): `object`
 
-Defined in: [models/preferences.ts:69](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/models/preferences.ts#L69)
+Defined in: [models/preferences.ts:69](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/models/preferences.ts#L69)
 
 Parses and validates unknown input as [SecurePreferences](../type-aliases/SecurePreferences.md).
 

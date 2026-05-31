@@ -2,6 +2,7 @@
 
 ## Modules
 
+- [const/admob](const/admob/Home.md)
 - [const/credits](const/credits/Home.md)
 - [const/greetings](const/greetings/Home.md)
 - [const/ingestionGuidance](const/ingestionGuidance/Home.md)
@@ -12,6 +13,7 @@
 - [hooks/useFirebaseUser](hooks/useFirebaseUser/Home.md)
 - [hooks/usePharmacyMapLocation](hooks/usePharmacyMapLocation/Home.md)
 - [hooks/useQuickExitGyroscope](hooks/useQuickExitGyroscope/Home.md)
+- [hooks/useRewardedAd](hooks/useRewardedAd/Home.md)
 - [lib/firebase](lib/firebase/Home.md)
 - [lib/firestore](lib/firestore/Home.md)
 - [lib/secureStorage](lib/secureStorage/Home.md)
@@ -30,6 +32,7 @@
 - [service/pharmacyDirections](service/pharmacyDirections/Home.md)
 - [service/pharmacyLocator](service/pharmacyLocator/Home.md)
 - [service/privacyService](service/privacyService/Home.md)
+- [service/rewardedAdService](service/rewardedAdService/Home.md)
 - [stores/databaseStore](stores/databaseStore/Home.md)
 - [stores/safePreferencesStore](stores/safePreferencesStore/Home.md)
 - [stores/storeSync](stores/storeSync/Home.md)

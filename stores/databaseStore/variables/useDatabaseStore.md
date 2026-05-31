@@ -2,7 +2,7 @@
 
 > `const` **useDatabaseStore**: `UseBoundStore`\<`StoreApi`\<[`DatabaseStore`](../type-aliases/DatabaseStore.md)\>\>
 
-Defined in: [stores/databaseStore.ts:35](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/stores/databaseStore.ts#L35)
+Defined in: [stores/databaseStore.ts:35](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/stores/databaseStore.ts#L35)
 
 Zustand store for authenticated session: user payload, auth flag, and encryption key.
 

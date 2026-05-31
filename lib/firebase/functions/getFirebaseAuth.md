@@ -2,7 +2,7 @@
 
 > **getFirebaseAuth**(): `Auth`
 
-Defined in: [lib/firebase.ts:76](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/lib/firebase.ts#L76)
+Defined in: [lib/firebase.ts:76](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/lib/firebase.ts#L76)
 
 Returns the singleton Firebase Auth instance for the current platform.
 

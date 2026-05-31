@@ -2,7 +2,7 @@
 
 > **formatDistance**(`meters`): `string`
 
-Defined in: [utils/geo.ts:34](https://github.com/ml-sutton/haj-uni/blob/c4ea4cc873a026e84388ed4b0ddafcab8b40f471/utils/geo.ts#L34)
+Defined in: [utils/geo.ts:34](https://github.com/ml-sutton/haj-uni/blob/df88fcd96a9f918fb4688ccfe38e80772a25e190/utils/geo.ts#L34)
 
 Formats a distance in metres for display (metres or kilometres).
 
