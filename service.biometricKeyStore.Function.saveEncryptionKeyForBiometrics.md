@@ -2,9 +2,9 @@
 
 > **saveEncryptionKeyForBiometrics**(`hexKey`): `Promise`\<`void`\>
 
-Defined in: [service/biometricKeyStore.ts:72](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/service/biometricKeyStore.ts#L72)
+Defined in: [service/biometricKeyStore.ts:61](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/service/biometricKeyStore.ts#L61)
 
-Stores the hex-encoded session encryption key in the OS keychain/keystore, gated by biometrics.
+Stores the hex-encoded session encryption key for biometric unlock.
 
 ## Parameters
 
@@ -20,10 +20,7 @@ Session key derived from PIN (same key used for encrypted DB access).
 
 Resolves when the key is written.
 
-## Throws
-
-When SecureStore write fails (e.g. user cancels biometric prompt).
-
 ## Remarks
 
-**Security:** This stores the full encryption key. Anyone who can pass device biometrics can decrypt local data. Never log or transmit `hexKey`.
+**Security:** With AsyncStorage backend, the key is not in the hardware keystore.
+Never log or transmit `hexKey`.

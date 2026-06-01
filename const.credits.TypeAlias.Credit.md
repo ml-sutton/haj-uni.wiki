@@ -2,7 +2,7 @@
 
 > **Credit** = `object`
 
-Defined in: [const/credits.ts:8](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/const/credits.ts#L8)
+Defined in: [const/credits.ts:8](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/const/credits.ts#L8)
 
 A single contributor entry for the About / credits screen.
 
@@ -12,7 +12,7 @@ A single contributor entry for the About / credits screen.
 
 > **alias**: `string`
 
-Defined in: [const/credits.ts:9](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/const/credits.ts#L9)
+Defined in: [const/credits.ts:9](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/const/credits.ts#L9)
 
 Display name or handle.
 
@@ -22,7 +22,7 @@ Display name or handle.
 
 > **pronouns**: `string`
 
-Defined in: [const/credits.ts:10](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/const/credits.ts#L10)
+Defined in: [const/credits.ts:10](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/const/credits.ts#L10)
 
 Pronouns shown alongside the name.
 
@@ -32,6 +32,6 @@ Pronouns shown alongside the name.
 
 > **title**: `string`
 
-Defined in: [const/credits.ts:11](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/const/credits.ts#L11)
+Defined in: [const/credits.ts:11](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/const/credits.ts#L11)
 
 Role on the project (e.g. engineer, designer).

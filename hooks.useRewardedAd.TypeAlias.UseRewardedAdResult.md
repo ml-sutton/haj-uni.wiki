@@ -2,7 +2,7 @@
 
 > **UseRewardedAdResult** = `object`
 
-Defined in: [hooks/useRewardedAd.ts:17](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L17)
+Defined in: [hooks/useRewardedAd.ts:17](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L17)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [hooks/useRewardedAd.ts:17](https://github.com/ml-sutton/haj-uni/blo
 
 > **error**: `string` \| `null`
 
-Defined in: [hooks/useRewardedAd.ts:21](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L21)
+Defined in: [hooks/useRewardedAd.ts:21](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L21)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [hooks/useRewardedAd.ts:21](https://github.com/ml-sutton/haj-uni/blo
 
 > **loaded**: `boolean`
 
-Defined in: [hooks/useRewardedAd.ts:19](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L19)
+Defined in: [hooks/useRewardedAd.ts:19](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L19)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [hooks/useRewardedAd.ts:19](https://github.com/ml-sutton/haj-uni/blo
 
 > **loading**: `boolean`
 
-Defined in: [hooks/useRewardedAd.ts:20](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L20)
+Defined in: [hooks/useRewardedAd.ts:20](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L20)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [hooks/useRewardedAd.ts:20](https://github.com/ml-sutton/haj-uni/blo
 
 > **retry**: () => `void`
 
-Defined in: [hooks/useRewardedAd.ts:23](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L23)
+Defined in: [hooks/useRewardedAd.ts:23](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L23)
 
 #### Returns
 
@@ -46,7 +46,7 @@ Defined in: [hooks/useRewardedAd.ts:23](https://github.com/ml-sutton/haj-uni/blo
 
 > **show**: () => `void`
 
-Defined in: [hooks/useRewardedAd.ts:22](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L22)
+Defined in: [hooks/useRewardedAd.ts:22](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L22)
 
 #### Returns
 
@@ -58,4 +58,4 @@ Defined in: [hooks/useRewardedAd.ts:22](https://github.com/ml-sutton/haj-uni/blo
 
 > **supported**: `boolean`
 
-Defined in: [hooks/useRewardedAd.ts:18](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L18)
+Defined in: [hooks/useRewardedAd.ts:18](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L18)

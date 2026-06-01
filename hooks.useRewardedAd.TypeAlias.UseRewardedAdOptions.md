@@ -2,7 +2,7 @@
 
 > **UseRewardedAdOptions** = `object`
 
-Defined in: [hooks/useRewardedAd.ts:13](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L13)
+Defined in: [hooks/useRewardedAd.ts:13](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L13)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [hooks/useRewardedAd.ts:13](https://github.com/ml-sutton/haj-uni/blo
 
 > `optional` **onRewardEarned?**: (`reward`) => `void`
 
-Defined in: [hooks/useRewardedAd.ts:14](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/hooks/useRewardedAd.ts#L14)
+Defined in: [hooks/useRewardedAd.ts:14](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/hooks/useRewardedAd.ts#L14)
 
 #### Parameters
 

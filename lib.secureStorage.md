@@ -2,6 +2,7 @@
 
 ## Variables
 
+- [FORCE\_ASYNC\_STORAGE\_BACKEND](../wiki/lib.secureStorage.Variable.FORCE_ASYNC_STORAGE_BACKEND)
 - [SecureStorageKeys](../wiki/lib.secureStorage.Variable.SecureStorageKeys)
 
 ## Functions

@@ -2,7 +2,7 @@
 
 > **getFirebaseApp**(): [`FirebaseApp`](https://firebase.google.com/docs/reference/js/app.firebaseapp)
 
-Defined in: [lib/firebase.ts:50](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/lib/firebase.ts#L50)
+Defined in: [lib/firebase.ts:50](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/lib/firebase.ts#L50)
 
 Returns the singleton Firebase app, initializing it on first use.
 

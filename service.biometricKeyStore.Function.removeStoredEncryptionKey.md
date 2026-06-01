@@ -2,9 +2,9 @@
 
 > **removeStoredEncryptionKey**(): `Promise`\<`void`\>
 
-Defined in: [service/biometricKeyStore.ts:96](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/service/biometricKeyStore.ts#L96)
+Defined in: [service/biometricKeyStore.ts:86](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/service/biometricKeyStore.ts#L86)
 
-Deletes the biometric-protected encryption key from secure storage.
+Deletes the biometric-protected encryption key from storage.
 
 ## Returns
 

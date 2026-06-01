@@ -2,7 +2,7 @@
 
 > **scheduleDoseReminders**(`doses`, `options?`): `Promise`\<`void`\>
 
-Defined in: [service/notificationService.ts:61](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/service/notificationService.ts#L61)
+Defined in: [service/notificationService.ts:61](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/service/notificationService.ts#L61)
 
 Schedules two local notifications per future dose: five minutes before and at dose time.
 

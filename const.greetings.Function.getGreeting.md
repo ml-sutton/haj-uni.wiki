@@ -2,7 +2,7 @@
 
 > **getGreeting**(): `string`
 
-Defined in: [const/greetings.ts:24](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/const/greetings.ts#L24)
+Defined in: [const/greetings.ts:24](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/const/greetings.ts#L24)
 
 Returns a time-appropriate greeting for the current local clock.
 

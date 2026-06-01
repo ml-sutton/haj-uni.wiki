@@ -2,7 +2,7 @@
 
 > **registerWithMnemonic**(`pin`, `mnemonicNormalized`): `Promise`\<`string`\>
 
-Defined in: [database/database.ts:125](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/database/database.ts#L125)
+Defined in: [database/database.ts:125](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/database/database.ts#L125)
 
 Registers a new account: random master key encrypts user data; PIN and mnemonic each wrap the master key.
 

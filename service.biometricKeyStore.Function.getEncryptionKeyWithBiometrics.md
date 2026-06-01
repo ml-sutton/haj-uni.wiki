@@ -2,16 +2,17 @@
 
 > **getEncryptionKeyWithBiometrics**(): `Promise`\<`string` \| `null`\>
 
-Defined in: [service/biometricKeyStore.ts:82](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/service/biometricKeyStore.ts#L82)
+Defined in: [service/biometricKeyStore.ts:72](https://github.com/ml-sutton/haj-uni/blob/b9e9cbf79fc886be6afcabe067b4230df22a18cd/service/biometricKeyStore.ts#L72)
 
-Retrieves the biometric-protected session encryption key after user authentication.
+Retrieves the session encryption key stored for biometric unlock.
 
 ## Returns
 
 `Promise`\<`string` \| `null`\>
 
-The hex key, or `null` if missing, cancelled, or read failed.
+The hex key, or `null` if missing or read failed.
 
 ## Remarks
 
-**Security:** Returns the same key as PIN unlock. Call only immediately before decrypting user data; clear in-memory copies on logout via [removeStoredEncryptionKey](../wiki/service.biometricKeyStore.Function.removeStoredEncryptionKey).
+Call only immediately before decrypting user data; clear on logout via
+[removeStoredEncryptionKey](../wiki/service.biometricKeyStore.Function.removeStoredEncryptionKey).
