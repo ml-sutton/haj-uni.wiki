@@ -2,7 +2,7 @@
 
 > **getFailedPinAttempts**(): `Promise`\<`number`\>
 
-Defined in: [service/authPolicyStore.ts:52](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/service/authPolicyStore.ts#L52)
+Defined in: [service/authPolicyStore.ts:52](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/service/authPolicyStore.ts#L52)
 
 Returns the current count of consecutive failed PIN attempts since last success.
 

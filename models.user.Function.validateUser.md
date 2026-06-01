@@ -2,7 +2,7 @@
 
 > **validateUser**(`data`): `object`
 
-Defined in: [models/user.ts:33](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/models/user.ts#L33)
+Defined in: [models/user.ts:33](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/models/user.ts#L33)
 
 Parses and validates unknown input as a [User](../wiki/models.user.TypeAlias.User).
 

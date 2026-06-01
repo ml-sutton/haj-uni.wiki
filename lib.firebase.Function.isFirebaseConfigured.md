@@ -2,7 +2,7 @@
 
 > **isFirebaseConfigured**(): `boolean`
 
-Defined in: [lib/firebase.ts:29](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/lib/firebase.ts#L29)
+Defined in: [lib/firebase.ts:29](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/lib/firebase.ts#L29)
 
 Whether the minimum Firebase client configuration is present in the environment.
 

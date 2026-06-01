@@ -2,7 +2,7 @@
 
 > **persistStoreToDatabase**(): `Promise`\<`void`\>
 
-Defined in: [stores/databaseStore.ts:51](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/stores/databaseStore.ts#L51)
+Defined in: [stores/databaseStore.ts:51](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/stores/databaseStore.ts#L51)
 
 Writes the current in-memory `user` to the encrypted local database.
 

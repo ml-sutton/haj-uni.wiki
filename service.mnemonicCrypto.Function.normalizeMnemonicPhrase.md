@@ -2,7 +2,7 @@
 
 > **normalizeMnemonicPhrase**(`phrase`): `string`
 
-Defined in: [service/mnemonicCrypto.ts:42](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/service/mnemonicCrypto.ts#L42)
+Defined in: [service/mnemonicCrypto.ts:42](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/service/mnemonicCrypto.ts#L42)
 
 Normalizes user-entered mnemonic text for validation and KDF input.
 

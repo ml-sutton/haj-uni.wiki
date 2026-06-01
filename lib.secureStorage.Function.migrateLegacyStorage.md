@@ -2,7 +2,7 @@
 
 > **migrateLegacyStorage**(): `Promise`\<`void`\>
 
-Defined in: [lib/secureStorage.ts:289](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/lib/secureStorage.ts#L289)
+Defined in: [lib/secureStorage.ts:289](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/lib/secureStorage.ts#L289)
 
 Eagerly migrates all known [SecureStorageKeys](../wiki/lib.secureStorage.Variable.SecureStorageKeys) from legacy AsyncStorage.
 

@@ -2,7 +2,7 @@
 
 > **extractDosageFromLabel**(`text`): `object`
 
-Defined in: [utils/prescriptionLabelParser.ts:77](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/prescriptionLabelParser.ts#L77)
+Defined in: [utils/prescriptionLabelParser.ts:77](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/prescriptionLabelParser.ts#L77)
 
 Finds the first dosage strength on the label (e.g. `2 mg`, `100 mcg`).
 

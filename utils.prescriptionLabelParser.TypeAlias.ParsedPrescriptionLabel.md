@@ -2,7 +2,7 @@
 
 > **ParsedPrescriptionLabel** = `object`
 
-Defined in: [utils/prescriptionLabelParser.ts:6](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/prescriptionLabelParser.ts#L6)
+Defined in: [utils/prescriptionLabelParser.ts:6](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/prescriptionLabelParser.ts#L6)
 
 Fields extracted from prescription label OCR text for the dose create form.
 
@@ -12,7 +12,7 @@ Fields extracted from prescription label OCR text for the dose create form.
 
 > **amount**: `number` \| `null`
 
-Defined in: [utils/prescriptionLabelParser.ts:8](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/prescriptionLabelParser.ts#L8)
+Defined in: [utils/prescriptionLabelParser.ts:8](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/prescriptionLabelParser.ts#L8)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [utils/prescriptionLabelParser.ts:8](https://github.com/ml-sutton/ha
 
 > **frequencyDays**: `number` \| `null`
 
-Defined in: [utils/prescriptionLabelParser.ts:10](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/prescriptionLabelParser.ts#L10)
+Defined in: [utils/prescriptionLabelParser.ts:10](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/prescriptionLabelParser.ts#L10)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [utils/prescriptionLabelParser.ts:10](https://github.com/ml-sutton/h
 
 > **medicationName**: `string` \| `null`
 
-Defined in: [utils/prescriptionLabelParser.ts:7](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/prescriptionLabelParser.ts#L7)
+Defined in: [utils/prescriptionLabelParser.ts:7](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/prescriptionLabelParser.ts#L7)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [utils/prescriptionLabelParser.ts:7](https://github.com/ml-sutton/ha
 
 > **rawText**: `string`
 
-Defined in: [utils/prescriptionLabelParser.ts:11](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/prescriptionLabelParser.ts#L11)
+Defined in: [utils/prescriptionLabelParser.ts:11](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/prescriptionLabelParser.ts#L11)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [utils/prescriptionLabelParser.ts:11](https://github.com/ml-sutton/h
 
 > **unit**: [`Unit`](../wiki/models.dosage.TypeAlias.Unit) \| `null`
 
-Defined in: [utils/prescriptionLabelParser.ts:9](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/prescriptionLabelParser.ts#L9)
+Defined in: [utils/prescriptionLabelParser.ts:9](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/prescriptionLabelParser.ts#L9)

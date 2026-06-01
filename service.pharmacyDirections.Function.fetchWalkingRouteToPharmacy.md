@@ -2,7 +2,7 @@
 
 > **fetchWalkingRouteToPharmacy**(`from`, `to`): `Promise`\<[`PharmacyRoute`](../wiki/service.pharmacyDirections.TypeAlias.PharmacyRoute)\>
 
-Defined in: [service/pharmacyDirections.ts:181](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/service/pharmacyDirections.ts#L181)
+Defined in: [service/pharmacyDirections.ts:181](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/service/pharmacyDirections.ts#L181)
 
 Fetches a walking route polyline from the user to a pharmacy.
 

@@ -2,7 +2,7 @@
 
 > **FirebaseBackupMetadata** = `object`
 
-Defined in: [service/firebaseBackup.ts:20](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/service/firebaseBackup.ts#L20)
+Defined in: [service/firebaseBackup.ts:20](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/service/firebaseBackup.ts#L20)
 
 Metadata about a cloud backup without downloading payload bytes.
 
@@ -12,6 +12,6 @@ Metadata about a cloud backup without downloading payload bytes.
 
 > **updatedAt**: `Date` \| `null`
 
-Defined in: [service/firebaseBackup.ts:22](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/service/firebaseBackup.ts#L22)
+Defined in: [service/firebaseBackup.ts:22](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/service/firebaseBackup.ts#L22)
 
 Last server-reported update time, or `null` if no backup exists.

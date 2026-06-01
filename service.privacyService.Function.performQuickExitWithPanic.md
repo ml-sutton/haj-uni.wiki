@@ -2,7 +2,7 @@
 
 > **performQuickExitWithPanic**(`onExit`): `Promise`\<`void`\>
 
-Defined in: [service/privacyService.ts:73](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/service/privacyService.ts#L73)
+Defined in: [service/privacyService.ts:73](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/service/privacyService.ts#L73)
 
 Attempts quick exit (when enabled), navigates away, then force-closes the app.
 

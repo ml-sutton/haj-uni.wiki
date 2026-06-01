@@ -2,7 +2,7 @@
 
 > **findClosestPharmacy**(`origin`, `pharmacies`): [`PharmacyPlace`](../wiki/service.pharmacyLocator.TypeAlias.PharmacyPlace) & `object` \| `null`
 
-Defined in: [utils/geo.ts:60](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/geo.ts#L60)
+Defined in: [utils/geo.ts:60](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/geo.ts#L60)
 
 Finds the pharmacy closest to an origin by straight-line distance.
 

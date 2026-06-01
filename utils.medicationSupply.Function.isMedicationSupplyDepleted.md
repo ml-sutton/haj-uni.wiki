@@ -2,7 +2,7 @@
 
 > **isMedicationSupplyDepleted**(`med`): `boolean`
 
-Defined in: [utils/medicationSupply.ts:9](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/medicationSupply.ts#L9)
+Defined in: [utils/medicationSupply.ts:9](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/medicationSupply.ts#L9)
 
 Whether the user has no remaining units of this medication on hand.
 

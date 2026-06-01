@@ -2,7 +2,7 @@
 
 > **getDoseActiveWindow**(`scheduledTime`): `object`
 
-Defined in: [utils/doseQueries.ts:17](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/utils/doseQueries.ts#L17)
+Defined in: [utils/doseQueries.ts:17](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/utils/doseQueries.ts#L17)
 
 Computes the inclusive time window during which an untaken dose is considered active.
 
