@@ -2,7 +2,7 @@
 
 > **saveEncryptionKeyForBiometrics**(`hexKey`): `Promise`\<`void`\>
 
-Defined in: [service/biometricKeyStore.ts:72](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/service/biometricKeyStore.ts#L72)
+Defined in: [service/biometricKeyStore.ts:72](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/service/biometricKeyStore.ts#L72)
 
 Stores the hex-encoded session encryption key in the OS keychain/keystore, gated by biometrics.
 

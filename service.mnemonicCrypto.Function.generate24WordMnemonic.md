@@ -2,7 +2,7 @@
 
 > **generate24WordMnemonic**(): `string`
 
-Defined in: [service/mnemonicCrypto.ts:29](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/service/mnemonicCrypto.ts#L29)
+Defined in: [service/mnemonicCrypto.ts:29](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/service/mnemonicCrypto.ts#L29)
 
 Generates a new BIP39 recovery phrase for account registration or recovery setup.
 

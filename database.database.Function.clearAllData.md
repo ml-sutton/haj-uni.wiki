@@ -2,7 +2,7 @@
 
 > **clearAllData**(): `Promise`\<`void`\>
 
-Defined in: [database/database.ts:414](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/database/database.ts#L414)
+Defined in: [database/database.ts:414](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/database/database.ts#L414)
 
 Permanently removes all stored app data (encrypted user, salt, safe prefs, wraps, biometric key).
 

@@ -2,7 +2,7 @@
 
 > **getSafePreferences**(): `object`
 
-Defined in: [stores/safePreferencesStore.ts:83](https://github.com/ml-sutton/haj-uni/blob/3f7c55059dd361e12e0aab4cbee581f0e1f6a849/stores/safePreferencesStore.ts#L83)
+Defined in: [stores/safePreferencesStore.ts:83](https://github.com/ml-sutton/haj-uni/blob/47db3053ac032c21c5c3084ead481f6befee1f2e/stores/safePreferencesStore.ts#L83)
 
 Snapshot of current safe preferences outside React components.
 
