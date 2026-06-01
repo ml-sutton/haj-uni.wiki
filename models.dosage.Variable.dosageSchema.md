@@ -1,0 +1,7 @@
+# Variable: dosageSchema
+
+> `const` **dosageSchema**: `ZodObject`\<\{ `amount`: `ZodNumber`; `doses`: `ZodArray`\<`ZodObject`\<\{ `id`: `ZodString`; `scheduledTime`: `ZodDate`; `takenTime`: `ZodNullable`\<`ZodDate`\>; \}, `"strip"`, `ZodTypeAny`, \{ `id`: `string`; `scheduledTime`: `Date`; `takenTime`: `Date` \| `null`; \}, \{ `id`: `string`; `scheduledTime`: `Date`; `takenTime`: `Date` \| `null`; \}\>, `"many"`\>; `frequencyDays`: `ZodNumber`; `id`: `ZodString`; `notes`: `ZodNullable`\<`ZodString`\>; `timesOfDay`: `ZodArray`\<`ZodObject`\<\{ `hour`: `ZodNumber`; `minute`: `ZodNumber`; \}, `"strip"`, `ZodTypeAny`, \{ `hour`: `number`; `minute`: `number`; \}, \{ `hour`: `number`; `minute`: `number`; \}\>, `"many"`\>; `unit`: `ZodEnum`\<\[`"mg"`, `"mL"`, `"mcg"`, `"g"`, `"IU"`, `"patch"`, `"Other"`\]\>; \}, `"strip"`, `ZodTypeAny`, \{ `amount`: `number`; `doses`: `object`[]; `frequencyDays`: `number`; `id`: `string`; `notes`: `string` \| `null`; `timesOfDay`: `object`[]; `unit`: `"Other"` \| `"mg"` \| `"mL"` \| `"mcg"` \| `"g"` \| `"IU"` \| `"patch"`; \}, \{ `amount`: `number`; `doses`: `object`[]; `frequencyDays`: `number`; `id`: `string`; `notes`: `string` \| `null`; `timesOfDay`: `object`[]; `unit`: `"Other"` \| `"mg"` \| `"mL"` \| `"mcg"` \| `"g"` \| `"IU"` \| `"patch"`; \}\>
+
+Defined in: [models/dosage.ts:57](https://github.com/ml-sutton/haj-uni/blob/26b9c022807f5f093810d81976f41fcd6883a154/models/dosage.ts#L57)
+
+Zod schema for a recurring dosage schedule attached to a medication.
